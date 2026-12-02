@@ -8,6 +8,14 @@
 
 SpendWise is built with Kotlin Multiplatform and Compose Multiplatform. The Android and iOS apps share the expense tracking interface and core logic, with small platform-specific storage and date-formatting implementations.
 
+## App preview
+
+<p align="center">
+  <img src="docs/screenshots/spendwise-home-ios.png" alt="SpendWise home screen on iOS showing the monthly budget and empty expenses state" width="360" />
+</p>
+
+*SpendWise running on the iPhone simulator.*
+
 ## Features
 
 - Set a monthly budget and track spending against it.
