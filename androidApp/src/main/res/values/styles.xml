@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.SpendWise" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/spendwise_splash_background</item>
+        <item name="android:statusBarColor">@color/spendwise_splash_background</item>
+        <item name="android:navigationBarColor">@color/spendwise_splash_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/spendwise_icon_background</item>
+    </style>
+</resources>
